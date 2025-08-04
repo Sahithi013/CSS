@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <h1 style="text-align: center;">Feedback Form</h1>
+    <head>
+        <style>
+             div{ margin: 5px 250px; 
+                border:2px solid black;
+                padding:10px;
+                background-color: rgb(255, 157, 0);
+}
+#id1{
+  background-color: #04AA6D;
+  border: none;
+  color: white;
+
+}
+        </style>
+    </head>
+<body >
+    <div>
+<form>
+  <label for="name"><strong>Name:</strong></label><br>
+  <input type="text" id="name" name="name"><br><br>
+  <label for="email"><strong>Email:</strong></label><br>
+  <input type="email" id="email" name="email"><br><br>
+  <label for="feedback"><strong>Feedback Message:</strong></label><br>
+  <textarea name="message" rows="10" columns="30">Please type your feedback here</textarea><br>
+  <p><strong>How Satisfied are you</strong></p>
+  <input type="radio" id="satisfied" name="opinion" value="Satisfied">
+  <label for="satisfied">Satisfied</label><br>
+  <input type="radio" id="neutral" name="opinion" value="Neutral">
+  <label for="neutral">Neutral</label><br>
+  <input type="radio" id="unsatisfied" name="opinion" value="Unsatisfied">
+  <label for="unsatisfied">Unsatisfied</label><br><br>
+  <input type="submit" id="id1" value="Submit">
+</form>
+</div>
